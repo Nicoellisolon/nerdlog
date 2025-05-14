@@ -8,5 +8,5 @@ m:0:2025-03-10T11:49:44.838785+00:00 myhost authpriv[2883]: non-ascii chars: Ñ‚Ð
 m:0:2025-03-10T11:49:44.838785+00:00 myhost syslog[581]: <emerg> User login successful
 m:0:2025-03-10T11:49:44.838785+00:00 myhost syslog[581]: <emerg> User login successful
 m:0:2025-03-10T11:49:44.988548+00:00 myhost syslog[581]: <emerg> User login successful
-m:0:2025-03-10T11:49:44.988548+00:00 myhost syslog[581]: <emerg> User login successful
+m:0:2025-03-10T11:49:44.988548+00:00 myhost ftp[500]: <emerg> User login successful
 exit_code:0
