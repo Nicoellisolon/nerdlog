@@ -375,3 +375,11 @@ If this project helps you, please give it a ⭐ — it means a lot!
 
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Back to top](https://img.shields.io/badge/Back-to%20top-9ca3af)](#repo)
+
+
+## 💾 Data Warning
+Make backup before upgrading versions.
+Corruption risk exists on custom operations.
+## 📄 License
+![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)
+[Apache-2.0](https://apache.org/licenses/LICENSE-2.0)
