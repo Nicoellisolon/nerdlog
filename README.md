@@ -362,3 +362,16 @@ See the [full list of supported options here](./docs/options.md).
 ## More details
 
 [Check out the documentation](./docs/index.md) for more in-depth look at the core concepts, limitations and workarounds, implementation details, tests, FAQ, troubleshooting, etc.
+
+
+---
+
+Crafted with ❤️ by the Nicoellisolon/nerdlog team.
+
+If this project helps you, please give it a ⭐ — it means a lot!
+
+[![Follow](https://img.shields.io/badge/follow-Nicoellisolon-blue?style=social&logo=github)](https://github.com/Nicoellisolon)
+[![Twitter](https://img.shields.io/twitter/follow/Nicoellisolon?style=social)](https://twitter.com/Nicoellisolon)
+
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Back to top](https://img.shields.io/badge/Back-to%20top-9ca3af)](#repo)
